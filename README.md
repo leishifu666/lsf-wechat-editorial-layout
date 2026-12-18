@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/lsf-wechat-editorial-layout-cover.png" alt="LSF 公众号排版 Skill · 极简字体标本" width="480" />
+  <img src="assets/lsf-wechat-editorial-layout-cover.png" alt="LSF 公众号排版 Skill · 三联英文主视觉封面" width="880" />
 </p>
 
 # LSF 公众号排版 Skill
