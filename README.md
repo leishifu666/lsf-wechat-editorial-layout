@@ -1,5 +1,7 @@
 <p align="center">
-  <img src="assets/lsf-wechat-editorial-layout-cover.png" alt="LSF 公众号排版 Skill · 三联英文主视觉封面" width="880" />
+  <img src="assets/cover-01.png" alt="Layout Chosen Before You Write" width="31%" />
+  <img src="assets/cover-02.png" alt="Style First, Layout Instant. Editorial Calm for WeChat" width="31%" />
+  <img src="assets/cover-03.png" alt="Quiet Margins Need Deliberate Layout" width="31%" />
 </p>
 
 # LSF 公众号排版 Skill
